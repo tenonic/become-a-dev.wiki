@@ -24,5 +24,5 @@ Create simple folder structure
 * Title (One)
 * Author (One)
 * Publisher (One)
-* ISBN code (Multiple)
+* ISBN codes (Multiple)
 
