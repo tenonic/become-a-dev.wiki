@@ -11,6 +11,7 @@ Create simple folder structure
                   book4.json
 ```
 
+> USE: `touch` command - once, `cp` - command 3 times
 
 **Day #2** 
 
