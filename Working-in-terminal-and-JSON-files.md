@@ -13,6 +13,9 @@ Create simple folder structure
 
 > USE: `touch` command - once, `cp` - command 3 times
 
+
+
+
 **Day #2** 
 
 * Look at the basic [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) file structure without getting in depth: 
