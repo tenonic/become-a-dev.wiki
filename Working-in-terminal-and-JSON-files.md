@@ -14,7 +14,7 @@ Create simple folder structure
 > USE: `touch` command - once, `cp` - command 3 times
 
 
-
+***
 
 **Day #2** 
 
