@@ -1,4 +1,4 @@
-**Terminal:** Create simple folder structure
+**Lesson 1:** Create simple folder structure
 
 ```
 /Library / shelf_1
