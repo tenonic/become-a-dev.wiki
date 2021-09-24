@@ -6,7 +6,7 @@ Create simple folder structure
 /my_library / shelf_1
                   book1.json
                   book2.json
-              / shelf_2
+            / shelf_2
                   book3.json
                   book4.json
 ```
