@@ -1,7 +1,7 @@
-**Lesson #1:** Create simple folder structure
+**Day #1:** Create simple folder structure
 
 ```
-/vera_library / shelf_1
+/my_library / shelf_1
                   book1.json
                   book2.json
               / shelf_2
