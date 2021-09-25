@@ -43,3 +43,4 @@ Create simple folder structure
 
 * Create a GitHub public or private repository
 * Follow along the Quick set up on GitHub to add `my_library` project code to your new GitHub repository online.
+* Verify that your code is on GitHub by browsing your repository on GitHub.com viewing the contents of your files.
