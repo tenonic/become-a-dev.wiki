@@ -37,3 +37,9 @@ Create simple folder structure
 }`
 
 
+***
+
+**Day #3** 
+
+* Create a GitHub public or private repository
+* Follow along the Quick set up on GitHub to add `my_library` project code to your new GitHub repository online.
